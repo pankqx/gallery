@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- back-left card -->
+    <group android:rotation="-14" android:pivotX="54" android:pivotY="76">
+        <path android:fillColor="#FF7C6CF2"
+            android:pathData="M38,34h32a5,5 0,0 1,5 5v32a5,5 0,0 1,-5 5h-32a5,5 0,0 1,-5 -5v-32a5,5 0,0 1,5 -5z" />
+    </group>
+    <!-- back-right card -->
+    <group android:rotation="14" android:pivotX="54" android:pivotY="76">
+        <path android:fillColor="#FFFF8A65"
+            android:pathData="M38,34h32a5,5 0,0 1,5 5v32a5,5 0,0 1,-5 5h-32a5,5 0,0 1,-5 -5v-32a5,5 0,0 1,5 -5z" />
+    </group>
+    <!-- front card -->
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M38,32h32a5,5 0,0 1,5 5v34a5,5 0,0 1,-5 5h-32a5,5 0,0 1,-5 -5v-34a5,5 0,0 1,5 -5z" />
+    <!-- sun -->
+    <path android:fillColor="#FFFFC447"
+        android:pathData="M62,44m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <!-- mountains -->
+    <path android:fillColor="#FF4C8DF6"
+        android:pathData="M37,70l12,-15l8,9l5,-6l9,12z" />
+</vector>
